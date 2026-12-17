@@ -840,16 +840,28 @@
       "id": "mtgzm4ir68mxeu",
       "name": "W碧娥",
       "admissionDate": "2023-12-21",
-      "icpDate": "2025-12-05",
+      "icpDate": "2026-11-23",
       "functionalStatus": "Independent",
       "ptTraining": "Yes",
       "assistiveDevice": "No",
       "status": "active",
       "dischargedAt": null,
       "dischargedMonth": null,
-      "assessmentHistory": [],
+      "assessmentHistory": [
+        {
+          "id": "mxqwvd2nj5v2jo",
+          "date": "2026-11-23",
+          "previousIcpDate": "2025-12-05",
+          "icpDate": "2026-11-23",
+          "cognitiveTool": "Berg Balance Scale",
+          "cognitiveScore": null,
+          "mbiScore": null,
+          "lawtonScore": null,
+          "notes": ""
+        }
+      ],
       "createdAt": "2026-08-31T08:39:35.523Z",
-      "updatedAt": "2026-08-31T08:39:35.523Z"
+      "updatedAt": "2026-12-17T01:59:18.767Z"
     },
     {
       "id": "mtgzmwz5jh54ry",
