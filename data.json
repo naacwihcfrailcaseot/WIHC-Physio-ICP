@@ -840,7 +840,7 @@
       "id": "mtgzm4ir68mxeu",
       "name": "W碧娥",
       "admissionDate": "2023-12-21",
-      "icpDate": "2026-11-23",
+      "icpDate": "2026-12-17",
       "functionalStatus": "Independent",
       "ptTraining": "Yes",
       "assistiveDevice": "No",
@@ -858,10 +858,21 @@
           "mbiScore": null,
           "lawtonScore": null,
           "notes": "18/20"
+        },
+        {
+          "id": "mxqwxc4nkuby81",
+          "date": "2026-12-17",
+          "previousIcpDate": "2026-11-23",
+          "icpDate": "2026-12-17",
+          "cognitiveTool": "Berg Balance Scale",
+          "cognitiveScore": null,
+          "mbiScore": null,
+          "lawtonScore": null,
+          "notes": "44/56"
         }
       ],
       "createdAt": "2026-08-31T08:39:35.523Z",
-      "updatedAt": "2026-12-17T02:00:34.687Z"
+      "updatedAt": "2026-12-17T02:00:50.855Z"
     },
     {
       "id": "mtgzmwz5jh54ry",
